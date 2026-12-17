@@ -4,3 +4,19 @@ __pycache__/
 *.pyc
 .DS_Store
 *.db
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+**/.venv/
+
+# UV
+.python-version
+
+# Personal resume documents
+AI-Workbench/src/code_sessions/resume/*.pdf
